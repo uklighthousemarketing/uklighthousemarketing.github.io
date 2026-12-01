@@ -256,6 +256,12 @@ form{box-shadow:none!important;border:1px solid var(--line)}
 input,select,textarea{background:var(--gray)!important}
 label.chip:has(input:checked){border-color:var(--blue)!important;background:var(--sky)!important}
 footer .big span{color:var(--blue)!important}
+.open{position:relative}
+.open > :not(.hero-lh){position:relative;z-index:1}
+.hero-lh{display:block;width:130px;height:auto;margin:0 auto 14px}
+@media (min-width:1100px){.hero-lh{position:absolute;right:max(2vw,16px);top:60px;width:clamp(300px,24vw,400px);margin:0}}
+@media (min-width:1100px) and (max-width:1279px){.hero-lh{right:0;width:250px}}
+.open h1 em{display:block;white-space:nowrap}
 </style>
 </head>
 <body>
@@ -266,8 +272,20 @@ footer .big span{color:var(--blue)!important}
 </nav></header>
 
 <section class="open" id="top">
+  <svg class="hero-lh" viewBox="-60 0 320 310" aria-hidden="true">
+    <defs><linearGradient id="beamL" x1="1" x2="0"><stop offset="0" stop-color="#E8CC98" stop-opacity=".55"/><stop offset="1" stop-color="#E8CC98" stop-opacity="0"/></linearGradient><linearGradient id="beamR" x1="0" x2="1"><stop offset="0" stop-color="#E8CC98" stop-opacity=".55"/><stop offset="1" stop-color="#E8CC98" stop-opacity="0"/></linearGradient></defs>
+    <path d="M100 66 L-60 28 L-60 104Z" fill="url(#beamL)"/><path d="M100 66 L260 28 L260 104Z" fill="url(#beamR)"/>
+    <path d="M78 50 L100 26 L122 50Z" fill="#fff"/><circle cx="100" cy="22" r="4" fill="#fff"/>
+    <rect x="82" y="50" width="36" height="30" rx="4" fill="#E8CC98"/><rect x="98" y="50" width="4" height="30" fill="#fff" opacity=".7"/>
+    <rect x="70" y="80" width="60" height="9" rx="4.5" fill="#fff"/>
+    <path d="M78 89 H122 L136 284 H64Z" fill="#fff"/>
+    <path d="M74.6 136 H125.4 L127.6 167 H72.4Z" fill="#14171C"/>
+    <path d="M70.4 204 H129.6 L131.8 235 H68.2Z" fill="#14171C"/>
+    <rect x="93" y="250" width="14" height="34" rx="7" fill="#1A5FD8"/>
+    <rect x="44" y="284" width="112" height="12" rx="6" fill="#fff"/>
+  </svg>
   <span class="kicker"><i></i>Branding · Social media · Advertising</span>
-  <h1>Find the gaps in your marketing. <em>Then close them.</em></h1>
+  <h1>Find the gaps in your marketing. <em>Then we close them.</em></h1>
   <p>UK Lighthouse Marketing is a UK-based branding, social media and advertising business for companies in Southern Africa. We start by finding exactly where your marketing is losing customers, then build the plan to fix it.</p>
   <div class="cta"><a class="btn hot" href="#check">Take the free health check</a><a class="btn ghost" href="#services">See our services</a></div>
   <div class="dash" role="img" aria-label="Example of a free marketing check-up">
