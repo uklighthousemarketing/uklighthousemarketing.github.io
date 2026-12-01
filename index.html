@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UK Lighthouse Marketing — Branding, Social Media &amp; Advertising</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: bright, assured, professional — a consultancy, not a template
+   IDEA: the audit report: a business sees its own gaps scored, then the fix
+   PICTURE: a sample check-up card under a centred headline, soft light gradients, no illustration
+   COLOUR and TYPE: white, sky, ocean blue, lighthouse red, sunshine yellow / Plus Jakarta Sans 800 + Instrument Sans
+   LAYOUT: centred opening over a sample audit report; editorial ledger; tabs; comparison tables; swipe row */
+:root{color-scheme:light;--bg:#fff;--soft:#F3F8FD;--sky:#E4F1FF;--ink:#0C2340;--muted:#51647A;--line:#DDE7F2;--blue:#1663E6;--blue2:#0E4FC4;--red:#F2493A;--sun:#FFC83D;--warm:#FFF4EE}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:"Plus Jakarta Sans","Instrument Sans",sans-serif;line-height:1.06;text-wrap:balance;margin:0;letter-spacing:-.02em}
+h2{font-size:clamp(32px,4.2vw,50px);font-weight:800}
+h3{font-size:22px;font-weight:700}
+p{margin:0}a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(56px,8vw,120px) max(5vw,16px)}
+.lede{font-size:17.5px;max-width:60ch;color:var(--muted);margin-top:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 28px;border-radius:12px;text-decoration:none;border:0;cursor:pointer;font:700 16px "Plus Jakarta Sans",sans-serif;transition:transform .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn.hot{background:var(--red);color:#fff}.btn.blue{background:var(--blue);color:#fff}
+.btn.ghost{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,label.q:focus-within,label.chip:focus-within{outline:3px solid var(--sun);outline-offset:2px}
+header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;gap:22px;padding:12px max(5vw,16px);max-width:1340px;margin:0 auto;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font:800 19px "Plus Jakarta Sans",sans-serif;text-decoration:none;white-space:nowrap}
+.links{display:flex;gap:4px 24px;margin-left:auto;font-size:15px;font-weight:500}
+.links a{text-decoration:none;color:var(--muted);padding:10px 0}.links a:hover{color:var(--blue)}
+nav .btn{min-height:44px;padding:0 20px}
+@media(max-width:940px){.links{order:3;width:100%;margin:0;overflow-x:auto}.links a{flex:none}nav .btn{margin-left:auto}}
+/* opening */
+
+.kicker{display:inline-flex;gap:10px;align-items:center;font-weight:600;font-size:15px;color:var(--blue2);background:#fff;padding:8px 16px;border-radius:999px;box-shadow:0 4px 14px -8px rgba(12,35,64,.3)}
+.kicker i{width:8px;height:8px;border-radius:50%;background:var(--red)}
+.open h1{font-size:clamp(42px,6.6vw,92px);font-weight:800;letter-spacing:-.035em;max-width:14ch;margin:22px auto 0}
+.open h1 em{font-style:normal;color:var(--blue)}
+.open p{font-size:clamp(17px,1.6vw,20px);color:var(--muted);max-width:58ch;margin:22px auto 30px}
+.open .cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.open{background:radial-gradient(60% 50% at 50% 0%,#E3F0FF 0%,rgba(255,255,255,0) 70%),radial-gradient(40% 40% at 85% 30%,#FFF3D6 0%,rgba(255,255,255,0) 70%),#fff;text-align:center;padding:clamp(56px,8vw,112px) max(5vw,16px) clamp(48px,6vw,88px)}
+.dash{max-width:1080px;margin:clamp(40px,6vw,72px) auto 0;background:#fff;border:1px solid var(--line);border-radius:22px;box-shadow:0 40px 80px -40px rgba(12,35,64,.35);text-align:left;overflow:hidden}
+.dtop{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 26px;border-bottom:1px solid var(--line);background:var(--soft)}
+.dtop b{display:block;font:800 18px "Plus Jakarta Sans"}.dtop span{font-size:14px;color:var(--muted)}
+.dscore{text-align:right}.dscore b{display:inline;font:800 40px/1 "Plus Jakarta Sans";color:var(--red)}
+.dbody{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr)}
+@media(max-width:760px){.dbody{grid-template-columns:1fr}}
+.drows{padding:10px 26px}
+.dr{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) 48px;gap:16px;align-items:center;padding:13px 0;border-bottom:1px solid var(--line)}
+.dr:last-child{border-bottom:0}
+.dr b{font:700 15px "Plus Jakarta Sans";display:block}.dr small{color:var(--muted);font-size:13px}
+.dr .bar{height:8px;border-radius:99px;background:var(--sky);overflow:hidden}.dr .bar i{display:block;height:100%;border-radius:99px}
+.dr em{font:800 15px "Plus Jakarta Sans";font-style:normal;text-align:right}
+@media(max-width:520px){.dr{grid-template-columns:1fr 44px}.dr .bar{grid-column:1/3;grid-row:2}}
+.dside{padding:22px 26px;border-left:1px solid var(--line);background:#FFFCF5}
+@media(max-width:760px){.dside{border-left:0;border-top:1px solid var(--line)}}
+.dside h4{font-size:16px;margin-bottom:10px}.dside ol{margin:0;padding-left:20px;display:grid;gap:10px;font-size:15px}
+.dnote{margin-top:18px;font-size:12.5px;color:var(--muted)}
+.promises{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));max-width:1240px;margin:0 auto;padding:28px max(5vw,16px)}
+.promises div{padding:6px 24px;border-left:1px solid var(--line);display:flex;gap:12px;align-items:center;font-weight:600}
+.promises div:first-child{border-left:0;padding-left:0}
+.promises svg{flex:none}
+@media(max-width:700px){.promises{grid-template-columns:1fr;gap:10px}.promises div{border:0;padding:0}}
+/* ledger */
+.split{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.4fr);gap:clamp(32px,5vw,80px);align-items:start}
+.split .side{position:sticky;top:100px}
+@media(max-width:900px){.split{grid-template-columns:1fr}.split .side{position:static}}
+.ledger{border-top:2px solid var(--ink)}
+.row{display:grid;grid-template-columns:150px minmax(0,1fr);gap:24px;padding:28px 0;border-bottom:1px solid var(--line)}
+.row b{font:800 40px/1 "Plus Jakarta Sans";color:var(--red);letter-spacing:-.03em}
+.row h3{font-size:20px;margin-bottom:6px}.row p{color:var(--muted);font-size:15.5px}
+.row .fix{margin-top:12px;display:inline-flex;gap:8px;background:var(--sky);color:var(--blue2);font-weight:600;font-size:14.5px;padding:8px 12px;border-radius:10px}
+@media(max-width:560px){.row{grid-template-columns:1fr;gap:8px}}
+.src{font-size:13px;color:var(--muted);margin-top:20px}
+/* health check */
+.check{background:var(--blue);color:#fff}
+.check .lede{color:#DCE8FF}
+.hc{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;margin-top:40px;align-items:start}
+@media(max-width:860px){.hc{grid-template-columns:1fr}}
+.qs{display:grid;gap:10px}
+label.q{display:flex;gap:14px;align-items:flex-start;background:rgba(255,255,255,.1);border:1.5px solid rgba(255,255,255,.22);border-radius:14px;padding:14px 16px;cursor:pointer}
+label.q input{width:22px;height:22px;margin:1px 0 0;accent-color:var(--sun);flex:none}
+label.q:has(input:checked){background:rgba(255,255,255,.2);border-color:var(--sun)}
+.result{background:#fff;color:var(--ink);border-radius:20px;padding:30px;position:sticky;top:100px}
+.score{font:800 clamp(56px,7vw,84px)/1 "Plus Jakarta Sans";color:var(--blue)}
+.score small{font-size:.35em;color:var(--muted)}
+.meter{height:10px;border-radius:99px;background:var(--sky);margin:16px 0}
+.meter i{display:block;height:100%;border-radius:99px;background:var(--red);width:0;transition:width .3s}
+.result p{color:var(--muted);font-size:15px;margin-top:6px}
+.result ul{margin:12px 0 20px;padding-left:20px;font-size:15px;display:grid;gap:4px}
+/* services tabs */
+.tabs{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:28px;margin-top:44px}
+@media(max-width:860px){.tabs{grid-template-columns:1fr}}
+.tablist{display:grid;gap:8px;align-content:start}
+.tablist button{all:unset;cursor:pointer;padding:18px 20px;border-radius:14px;background:var(--soft);display:grid;gap:2px;min-height:44px}
+.tablist button b{font:700 20px "Plus Jakarta Sans"}.tablist button span{font-size:14.5px;color:var(--muted)}
+.tablist button[aria-selected=true]{background:var(--ink);color:#fff}.tablist button[aria-selected=true] span{color:#C9D6E6}
+@media(max-width:860px){.tablist{grid-auto-flow:column;grid-auto-columns:minmax(160px,1fr);overflow-x:auto}}
+.panel{border:1px solid var(--line);border-radius:20px;padding:8px 28px}
+.svc{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 24px;padding:22px 0;border-bottom:1px solid var(--line)}
+.svc:last-child{border-bottom:0}
+.svc h4{font-size:19px;font-weight:700}.svc p{color:var(--muted);font-size:15px;grid-column:1}
+.svc .tags{grid-row:1/3;grid-column:2;align-self:center;font-size:13px;font-weight:600;color:var(--blue2);text-align:right;max-width:200px}
+@media(max-width:600px){.svc{grid-template-columns:1fr}.svc .tags{grid-row:auto;grid-column:1;text-align:left}}
+/* diaspora */
+.dias{background:var(--warm)}
+.dgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+@media(max-width:860px){.dgrid{grid-template-columns:1fr}}
+.route{background:#fff;border-radius:24px;padding:28px;box-shadow:0 20px 44px -26px rgba(242,73,58,.5)}
+.route .cols{display:grid;grid-template-columns:1fr 56px 1fr;align-items:center}
+.route h4{font-size:15px;color:var(--muted);font-weight:600;margin-bottom:10px}
+.route ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-weight:700;font-family:"Plus Jakarta Sans"}
+.route li{background:var(--soft);padding:10px 14px;border-radius:10px}
+.route .home li{background:var(--warm);color:var(--red)}
+.sectors{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.sectors span{font-size:14px;font-weight:600;padding:8px 14px;border-radius:999px;background:#fff;border:1px solid #F7D5C8}
+/* tables */
+table{width:100%;border-collapse:collapse;margin-top:36px;font-size:15px}
+th,td{text-align:left;padding:16px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+thead th{font:700 14px "Plus Jakarta Sans";color:var(--muted);border-bottom:2px solid var(--ink)}
+td.num{font:800 22px "Plus Jakarta Sans";color:var(--blue);white-space:nowrap;text-align:right}
+td.ctry{font:700 17px "Plus Jakarta Sans";white-space:nowrap}
+.pkt th:not(:first-child),.pkt td:not(:first-child){text-align:center}
+.pkt thead th{font-size:20px;color:var(--ink);padding-bottom:18px}
+.pkt thead th small{display:block;font:500 13px "Instrument Sans";color:var(--muted);margin-top:4px}
+.pkt .hi{background:var(--sky)}
+.pkt thead th.hi{border-radius:14px 14px 0 0;background:var(--blue);color:#fff}.pkt thead th.hi small{color:#DCE8FF}
+.yes{color:var(--blue);font-weight:800}.no{color:#B4C2D3}
+.scroll{overflow-x:auto}
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:44px;counter-reset:s}
+@media(max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.steps{grid-template-columns:1fr}}
+.steps div{padding:26px;border-radius:20px;background:var(--soft);position:relative}
+.steps div:nth-child(1){background:#FFF6DA}.steps div:nth-child(2){background:#FFE9E3}.steps div:nth-child(3){background:var(--sky)}.steps div:nth-child(4){background:#E2F7F1}
+.steps h3{font-size:26px;margin-bottom:10px}.steps p{color:var(--muted);font-size:15px}
+.steps small{display:block;font-weight:700;color:var(--ink);margin-bottom:24px;font-size:14px}
+.inds{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.inds span{border:1px solid var(--line);padding:9px 15px;border-radius:999px;font-size:14.5px}
+/* ideas */
+.ideas{background:var(--ink);color:#fff}
+.ideas .lede{color:#C9D6E6}
+.rowhead{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+.arrows{display:flex;gap:10px}
+.arrows button{width:48px;height:48px;border-radius:50%;border:1.5px solid rgba(255,255,255,.4);background:transparent;color:#fff;font-size:20px;cursor:pointer}
+.track{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:36px;padding-bottom:12px}
+.idea{flex:0 0 min(420px,85%);scroll-snap-align:start;background:#fff;color:var(--ink);border-radius:22px;padding:28px;display:flex;flex-direction:column;gap:12px}
+.idea .tag{font-size:13px;font-weight:700;color:var(--red)}
+.idea p{color:var(--muted);font-size:15.5px}
+.note{font-size:13px;color:#A9BBD0;margin-top:14px}
+/* why */
+.why{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;margin-top:40px;border-top:2px solid var(--ink)}
+.why div{padding:30px 30px 30px 0;border-bottom:1px solid var(--line)}
+.why div:nth-child(even){padding-left:30px;border-left:1px solid var(--line)}
+@media(max-width:700px){.why{grid-template-columns:1fr}.why div:nth-child(even){padding-left:0;border-left:0}}
+.why h3{margin-bottom:8px}.why p{color:var(--muted)}
+/* contact */
+.contact{background:linear-gradient(135deg,#FF6A4D,#F2493A);color:#fff}
+.cgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:start}
+@media(max-width:860px){.cgrid{grid-template-columns:1fr}}
+.next{margin-top:28px;display:grid;gap:14px}
+.next div{display:flex;gap:14px;align-items:flex-start}
+.next span{flex:none;width:34px;height:34px;border-radius:50%;background:#fff;color:var(--red);display:grid;place-items:center;font-weight:800}
+.next p{color:#FFE6DF}.next b{color:#fff}
+form{background:#fff;color:var(--ink);border-radius:24px;padding:clamp(22px,3vw,34px);display:grid;gap:16px;box-shadow:0 30px 60px -30px rgba(80,10,0,.5)}
+.row2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px}
+label.f{display:grid;gap:6px;font-weight:600;font-size:14.5px}
+input,select,textarea{font:16px "Instrument Sans";padding:12px 14px;border-radius:10px;border:1.5px solid var(--line);background:var(--soft);color:var(--ink);min-height:48px;width:100%}
+textarea{min-height:100px;resize:vertical}
+fieldset{border:0;padding:0;margin:0}legend{font-weight:600;font-size:14.5px;margin-bottom:8px}
+label.chip{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:10px;border:1.5px solid var(--line);margin:0 8px 8px 0;cursor:pointer;font-size:14.5px}
+label.chip input{width:18px;height:18px;min-height:0;accent-color:var(--blue)}
+label.chip:has(input:checked){border-color:var(--blue);background:var(--sky)}
+.sent{display:none;background:var(--sky);padding:16px;border-radius:12px;font-size:15px}
+.mail{font-size:13px;color:var(--muted)}
+footer{background:#fff;padding:56px max(5vw,16px) 36px}
+footer .big{font:800 clamp(36px,8.5vw,128px)/.95 "Plus Jakarta Sans";letter-spacing:-.04em;color:var(--ink);max-width:1240px;margin:0 auto}
+footer .big span{color:var(--blue)}
+footer .meta{max-width:1240px;margin:28px auto 0;display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;color:var(--muted);font-size:14px;border-top:1px solid var(--line);padding-top:20px}
+
+
+.logo{font-size:32px!important;gap:14px!important;letter-spacing:-.025em}
+.logo svg{width:56px;height:56px}
+nav{padding-top:16px!important;padding-bottom:16px!important}
+@media(max-width:600px){.logo{font-size:24px!important}.logo svg{width:44px;height:44px}}
+.open h1{font-size:clamp(34px,4.8vw,66px)!important;max-width:16ch!important}
+.gaprow{grid-template-columns:1fr!important;padding:24px 0!important}
+.gaprow h3{font-size:21px}
+.dr2{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.dr2:last-child{border-bottom:0}.dr2 b{font:600 16.5px "Plus Jakarta Sans"}
+.st{flex:none;font-size:13.5px;font-weight:700;padding:6px 12px;border-radius:999px;white-space:nowrap}
+.st-a{background:var(--ink);color:#fff}.st-b{background:var(--gray);color:var(--ink)}.st-c{background:var(--sky);color:var(--blue2)}
+[hidden]{display:none!important}
+.pbtn{all:unset;cursor:pointer;display:block;font:700 20px "Plus Jakarta Sans";padding:12px 10px;border-radius:12px}
+.pbtn:focus-visible{outline:3px solid var(--blue)}
+.pkt thead th{padding:6px 8px!important}
+.pkt thead th.hi .pbtn small{color:#DCE6F7}
+/* refined pass: blue + light grey + black, one yellow accent on the headline */
+:root{--ink:#14171C;--muted:#5B6470;--line:#E2E6EB;--soft:#F3F4F6;--sky:#EAF1FD;--gray:#F3F4F6;--blue:#1A5FD8;--blue2:#134AAD}
+.btn.hot,.btn.blue{background:var(--ink)!important;color:#fff!important;box-shadow:none!important}
+nav .btn.hot{background:var(--blue)!important}
+.open{background:linear-gradient(180deg,#1A5FD8,#164FB6)!important;color:#fff;padding-bottom:0!important}
+.open h1{color:#fff}.open h1 em{color:#E8CC98}
+.open p{color:#DCE6F7}
+.kicker{color:var(--ink)}.kicker i{background:var(--blue)}
+.open .btn.hot{background:#fff!important;color:var(--ink)!important}
+.open .btn.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.8)}
+.open .dash{color:var(--ink);margin-bottom:-140px;position:relative;z-index:2}
+.dscore b{color:var(--ink)!important}
+.dr .bar i{background:var(--blue)!important}
+.dside{background:var(--gray)!important}
+.promises{max-width:none;background:var(--gray);padding:170px max(5vw,16px) 30px;border-bottom:1px solid var(--line)}
+.promises div{border-left-color:var(--line)!important;justify-content:center}
+@media(max-width:700px){.promises div{justify-content:flex-start}}
+.promises svg circle{fill:#fff}.promises svg path{stroke:var(--blue)}
+#gaps{background:#fff!important}
+.row b{color:var(--blue)!important}
+.row .fix{background:var(--gray)!important;color:var(--ink)!important}
+.check{background:var(--gray)!important;color:var(--ink)!important}
+.check .lede{color:var(--muted)!important}
+label.q{background:#fff!important;border:1.5px solid var(--line)!important}
+label.q input{accent-color:var(--blue)!important}
+label.q:has(input:checked){border-color:var(--blue)!important}
+.result{border:1px solid var(--line)}
+.score{color:var(--ink)!important}.meter{background:var(--gray)!important}.meter i{background:var(--blue)!important}
+.tablist button{background:var(--gray)!important;color:var(--ink)!important}
+.tablist button[aria-selected=true]{background:var(--ink)!important;color:#fff!important}
+.svc .tags{color:var(--blue2)!important}
+.dias{background:var(--gray)!important}
+.route{box-shadow:none!important;border:1px solid var(--line)}
+.route li{background:var(--gray)!important}
+.route .home li{background:var(--sky)!important;color:var(--blue2)!important}
+.route path{stroke:var(--blue)}
+.sectors span{background:#fff!important;border-color:var(--line)!important}
+td.num{color:var(--ink)!important}
+.steps div{background:var(--gray)!important}
+.steps small{color:var(--blue)!important}
+#packages{background:var(--gray)!important}
+.pkt .hi{background:#fff!important}
+.pkt thead th.hi{background:var(--ink)!important}
+.yes{color:var(--blue)!important}
+.ideas{background:#fff!important;color:var(--ink)!important;border-top:1px solid var(--line)}
+.ideas .lede,.ideas .note{color:var(--muted)!important}
+.arrows button{color:var(--ink)!important;border-color:var(--line)!important;background:#fff}
+.idea{background:var(--gray)!important}
+.idea .tag{color:var(--blue)!important}
+.contact{background:var(--gray)!important;color:var(--ink)!important}
+.next span{background:var(--ink)!important;color:#fff!important}
+.next p{color:var(--muted)!important}.next b{color:var(--ink)!important}
+form{box-shadow:none!important;border:1px solid var(--line)}
+input,select,textarea{background:var(--gray)!important}
+label.chip:has(input:checked){border-color:var(--blue)!important;background:var(--sky)!important}
+footer .big span{color:var(--blue)!important}
+</style>
+</head>
+<body>
+<header><nav aria-label="Main">
+  <a class="logo" href="#top"><svg width="44" height="44" viewBox="0 0 42 42" aria-hidden="true"><rect width="42" height="42" rx="10" fill="#14171C"/><path d="M21 13.5 L4 9 L4 18Z M21 13.5 L38 9 L38 18Z" fill="#E8CC98" opacity=".5"/><path d="M16.5 11 L21 6.5 L25.5 11Z" fill="#fff"/><rect x="17.5" y="11" width="7" height="5" rx="1" fill="#E8CC98"/><rect x="15.5" y="16" width="11" height="1.8" rx=".9" fill="#fff"/><path d="M17 17.8 H25 L27 35 H15Z" fill="#fff"/><path d="M16.1 24 H25.9 L26.3 27.5 H15.7Z" fill="#1A5FD8"/><rect x="12.5" y="35" width="17" height="2.2" rx="1.1" fill="#fff"/></svg>UK Lighthouse Marketing</a>
+  <div class="links"><a href="#gaps">Where you lose customers</a><a href="#check">Health check</a><a href="#services">Services</a><a href="#packages">Packages</a><a href="#contact">Contact</a></div>
+  <a class="btn hot" href="#contact">Book a call</a>
+</nav></header>
+
+<section class="open" id="top">
+  <span class="kicker"><i></i>Branding · Social media · Advertising</span>
+  <h1>Find the gaps in your marketing. <em>Then close them.</em></h1>
+  <p>UK Lighthouse Marketing is a UK-based branding, social media and advertising business for companies in Southern Africa. We start by finding exactly where your marketing is losing customers, then build the plan to fix it.</p>
+  <div class="cta"><a class="btn hot" href="#check">Take the free health check</a><a class="btn ghost" href="#services">See our services</a></div>
+  <div class="dash" role="img" aria-label="Example of a free marketing check-up">
+    <div class="dtop"><div><b>Your free marketing check-up</b><span>An example of what you'll receive</span></div></div>
+    <div class="dbody">
+      <div class="drows" id="drows"></div>
+      <div class="dside"><h4>What happens next</h4><ol><li>We talk you through your check-up on a call</li><li>We agree what matters most for your business</li><li>You decide if you'd like our help — no pressure</li></ol></div>
+    </div>
+  </div>
+</section>
+
+<div class="promises">
+  <div><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#E4F1FF"/><path d="M8 13.5l3.5 3.5L18.5 10" stroke="#1663E6" stroke-width="2.6" fill="none" stroke-linecap="round"/></svg>Audit before any spend</div>
+  <div><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#FFE9E3"/><path d="M8 13.5l3.5 3.5L18.5 10" stroke="#F2493A" stroke-width="2.6" fill="none" stroke-linecap="round"/></svg>Plain-English monthly reports</div>
+  <div><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#FFF6DA"/><path d="M8 13.5l3.5 3.5L18.5 10" stroke="#D99A00" stroke-width="2.6" fill="none" stroke-linecap="round"/></svg>Based in the UK</div>
+</div>
+
+<section class="band" id="gaps" style="background:var(--soft)"><div class="wrap split">
+  <div class="side">
+    <h2>Your customers are out there. Are they finding you?</h2>
+    <p class="lede">Whether your customers are down the road, in another city or overseas, these are the places businesses most often lose them. Our free audit shows which ones apply to you.</p>
+    <a class="btn hot" href="#contact" style="margin-top:24px">Get my free audit</a>
+  </div>
+  <div class="ledger" id="ledger"></div>
+</div></section>
+
+<section class="band check" id="check"><div class="wrap">
+  <h2>How polished is your marketing?</h2>
+  <p class="lede">Tick everything that's true for your business today. It takes a minute and shows you where to start.</p>
+  <div class="hc">
+    <div class="qs" id="qs"></div>
+    <div class="result" aria-live="polite">
+      <div class="score"><span id="sc">0</span><small> / 8</small></div>
+      <div class="meter"><i id="bar"></i></div>
+      <h3 id="rt">Foundations first</h3>
+      <p id="rp"></p>
+      <ul id="fix"></ul>
+      <a class="btn hot" href="#contact">Get my free audit</a>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="services"><div class="wrap">
+  <h2>What we do</h2>
+  <p class="lede">Choose an area to see what's in it. Pick one service, or let us look after your marketing for you.</p>
+  <div class="tabs">
+    <div class="tablist" role="tablist" id="tablist"></div>
+    <div class="panel" role="tabpanel" id="panel"></div>
+  </div>
+</div></section>
+
+<section class="band dias" id="diaspora"><div class="wrap dgrid">
+  <div>
+    <h2>Your customers abroad are on our doorstep.</h2>
+    <p class="lede">The UK is now Zimbabwe's biggest source of remittances, and Southern Africans across Britain buy homes, pay school fees, take out cover and send groceries home. Because we're in the UK, we can reach them for you — on their social media and in their communities.</p>
+    <div class="sectors"><span>Property &amp; land</span><span>Money &amp; insurance</span><span>Schools &amp; colleges</span><span>Food &amp; gifting</span></div>
+  </div>
+  <div class="route">
+    <div class="cols">
+      <div><h4>In the UK</h4><ul><li>London</li><li>Birmingham</li><li>Leicester</li><li>Manchester</li><li>Leeds</li></ul></div>
+      <svg viewBox="0 0 56 200" width="56" height="200" aria-hidden="true"><path d="M8 100 H44" stroke="#F2493A" stroke-width="3" stroke-dasharray="4 6"/><path d="M38 92 L48 100 L38 108" fill="none" stroke="#F2493A" stroke-width="3"/></svg>
+      <div class="home"><h4>Back home</h4><ul><li>Harare</li><li>Bulawayo</li><li>Johannesburg</li><li>Gaborone</li><li>Lusaka</li></ul></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="markets"><div class="wrap">
+  <h2>The markets we're built for</h2>
+  <p class="lede">Each country has its own platforms, payment habits and rhythms, so each gets its own playbook.</p>
+  <div class="scroll"><table class="stack" id="mtable"><thead><tr><th>Country</th><th style="text-align:right">Social media users</th><th>Where attention lives</th><th>Our play</th></tr></thead><tbody></tbody></table></div>
+  <p class="src">Social media user identities, October 2026, from DataReportal. Next: Namibia, Malawi, Lesotho, Eswatini and Angola, then the rest of the continent.</p>
+</div></section>
+
+<section class="band" id="process" style="padding-top:0"><div class="wrap">
+  <h2>How we work</h2>
+  <div class="steps">
+    <div><small>Weeks 1–2</small><h3>Audit</h3><p>We look at how people find you, how quickly you reply, what you post and what your competitors are doing. You get a clear report, whatever you decide next.</p></div>
+    <div><small>Weeks 3–4</small><h3>Fix</h3><p>We sort out the basics first, like your Google listing, your pages and your look, so nothing is wasted when we start promoting you.</p></div>
+    <div><small>Month 2</small><h3>Launch</h3><p>Your posts, videos and adverts go live as one plan, so everything tells the same story.</p></div>
+    <div><small>Every month</small><h3>Report</h3><p>One plain-English report: what brought in enquiries and sales, what didn't, and where the next budget should go.</p></div>
+  </div>
+  <h3 style="margin-top:56px;font-size:19px">Industries we're set up to serve</h3>
+  <div class="inds"><span>Retail &amp; FMCG</span><span>Restaurants &amp; hospitality</span><span>Tourism &amp; safari</span><span>Property developers</span><span>Fintech &amp; banking</span><span>Schools &amp; colleges</span><span>Health &amp; wellness</span><span>Fashion &amp; beauty</span><span>Music &amp; events</span><span>NGOs</span><span>Mining &amp; B2B</span><span>Brands entering Africa</span></div>
+</div></section>
+
+<section class="band" id="packages" style="background:var(--soft)"><div class="wrap">
+  <h2>Three ways to work with us</h2>
+  <p class="lede">Every plan is quoted per market and can be billed in GBP, USD or local currency.</p>
+  <div class="scroll"><table class="pkt" id="ptable"></table></div>
+  <p class="src" style="margin-top:16px">Click a plan to compare it. Advert budgets are paid directly to the platforms and are separate from our fee.</p>
+  <div style="margin-top:22px"><a class="btn blue" href="#contact" id="pcta">Ask about Signature</a></div>
+</div></section>
+
+<section class="band ideas"><div class="wrap">
+  <div class="rowhead"><div><h2>The kind of ideas we bring</h2><p class="lede">Swipe through a few campaign concepts.</p></div>
+  <div class="arrows"><button type="button" id="prev" aria-label="Previous idea">←</button><button type="button" id="next" aria-label="Next idea">→</button></div></div>
+  <div class="track" id="track" tabindex="0"></div>
+  <p class="note">Illustrative concepts to show our thinking, not client work.</p>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Why UK Lighthouse Marketing</h2>
+  <div class="why">
+    <div><h3>Audit first</h3><p>Before we recommend anything, we measure where your marketing stands today, so every decision is based on your own numbers.</p></div>
+    <div><h3>Proof, not promises</h3><p>Every month you see which posts and adverts actually brought in customers, in plain English.</p></div>
+    <div><h3>Real over robotic</h3><p>We use AI for speed, and real people, real customers and real stories for the content your audience trusts.</p></div>
+    <div><h3>Built for how people buy</h3><p>Short videos, social media and Google, all made to look great on a phone.</p></div>
+  </div>
+</div></section>
+
+<section class="band contact" id="contact"><div class="wrap cgrid">
+  <div>
+    <h2>Let's see what your marketing could be doing.</h2>
+    <div class="next">
+      <div><span>1</span><p><b>Tell us about your business.</b> Two minutes, no obligation.</p></div>
+      <div><span>2</span><p><b>Get a free first-look audit</b> within one working day.</p></div>
+      <div><span>3</span><p><b>Decide what happens next.</b> The audit is yours to keep either way.</p></div>
+    </div>
+  </div>
+  <form id="f" novalidate>
+    <div class="row2"><label class="f">Your name<input id="nm" required autocomplete="name"></label><label class="f">Business<input id="biz" autocomplete="organization"></label></div>
+    <div class="row2"><label class="f">Email or phone number<input id="em" required></label>
+      <label class="f">Main market<select id="mk2"><option>South Africa</option><option>Zimbabwe</option><option>Botswana</option><option>Zambia</option><option>Mozambique</option><option>Namibia</option><option>United Kingdom</option><option>More than one country</option><option>Somewhere else</option></select></label></div>
+    <label class="f" id="morewrap" hidden>Which countries?<input id="more" placeholder="e.g. South Africa, Zambia and the UK"></label>
+    <fieldset><legend>What do you need?</legend><div id="needs"></div></fieldset>
+    <label class="f">Anything else?<textarea id="msg" placeholder="Goals, budget, timelines…"></textarea></label>
+    <button class="btn hot" type="submit">Send enquiry</button>
+    <div class="sent" id="sent" role="status"></div>
+    <p class="mail">Prefer email? Write to us at <a href="mailto:team@uklighthousemarketing.com" style="color:var(--blue);font-weight:600">team@uklighthousemarketing.com</a></p>
+  </form>
+</div></section>
+
+<footer>
+  <div class="big">UK Lighthouse <span>Marketing</span></div>
+  <div class="meta"><span>Branding, social media &amp; advertising. Based in the UK, focused on Southern Africa.</span><span>© 2026 UK Lighthouse Marketing</span></div>
+</footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const dr=[["Can people find you online?","Needs work"],["Do you reply to customers fast enough?","Needs work"],["Do your adverts bring in customers?","Not sure yet"],["Does your content get noticed?","Getting there"],["Are you reaching customers overseas?","Not yet"]];
+const tone={"Needs work":"st-a","Not sure yet":"st-b","Getting there":"st-c","Not yet":"st-b"};
+$('drows').innerHTML=dr.map(r=>`<div class="dr2"><b>${r[0]}</b><span class="st ${tone[r[1]]}">${r[1]}</span></div>`).join('');
+const gaps=[
+ ["Not knowing what's working","Money goes on posts and adverts with no clear way of telling which ones actually bring in customers."],
+ ["Adverts that lead nowhere","People click, land somewhere that doesn't help them buy, and leave."],
+ ["Hard to find online","When someone searches for what you sell, a competitor shows up first."],
+ ["Slow replies","Messages and comments wait hours for an answer, and the customer moves on."],
+ ["Content people scroll past","Flyers and price lists instead of content people actually stop for and share."],
+ ["Not reaching further afield","Customers in other cities, and in the UK and overseas, never hear about you."]];
+$('ledger').innerHTML=gaps.map(g=>`<div class="row gaprow"><div><h3>${g[0]}</h3><p>${g[1]}</p></div></div>`).join('');
+const qs=[
+ ["We know which posts and adverts bring us customers.","Find out what's actually bringing in customers"],
+ ["When people search for us on Google, they find us, our website and good recent reviews.","Get found on Google"],
+ ["We reply to customer messages and comments within an hour.","Reply to customers faster"],
+ ["Most of what we post is short video, not flyers or price lists.","Post more short videos"],
+ ["When people click our adverts, it's easy for them to buy or get in touch.","Make it easy to buy after someone clicks"],
+ ["We have a clear plan for what we post and advertise each month.","Plan your posts and adverts each month"],
+ ["We post every week, not only when there's a promotion.","Post regularly"],
+ ["Our content features real customers or staff.","Show real people in your content"]];
+$('qs').innerHTML=qs.map((q,i)=>`<label class="q"><input type="checkbox" id="q${i}"><span>${q[0]}</span></label>`).join('');
+const upd=()=>{const t=qs.map((q,i)=>$('q'+i).checked),n=t.filter(Boolean).length;$('sc').textContent=n;$('bar').style.width=n/8*100+'%';
+ const r=n<=3?["Foundations first","Your audience is online, but the basics that turn attention into sales aren't in place yet. That's the most common picture, and the quickest to fix.","Essential"]:n<=6?["Ready to scale","The foundations are mostly there. Close the remaining gaps and your posts and adverts will start paying back properly.","Signature"]:["Polished — time to expand","You're ahead of most businesses in the region. Next: new markets, the UK diaspora or bigger campaigns.","Bespoke"];
+ $('rt').textContent=r[0];$('rp').textContent=r[1]+' Suggested plan: '+r[2]+'.';
+ const miss=qs.filter((q,i)=>!t[i]).slice(0,4).map(q=>`<li>${q[1]}</li>`).join('');$('fix').innerHTML=miss?'<li style="list-style:none;margin-left:-20px;font-weight:700">Where to start:</li>'+miss:'';};
+$('qs').addEventListener('change',upd);upd();
+const stages=[
+ ["Get seen","Show up where your customers are",[["Social media management","We plan, post and reply on your pages, so you stay active every week without the stress.","Facebook · Instagram · TikTok · LinkedIn"],["Content & short videos","Eye-catching posts, captions and short videos edited from your own photos and clips.","Posts · reels · stories"],["Paid adverts","Adverts shown to the right people in the right places, checked and improved every week.","Facebook · Instagram · TikTok · Google"]]],
+ ["Get found","Be easy to find and easy to choose",[["Getting found on Google","Your Google listing set up properly, with your details, photos and a steady flow of reviews.","Google Search · Google Maps"],["Websites","Clean, fast websites that work well on phones and turn visitors into enquiries.","Design · build · launch"]]],
+ ["Look the part","A brand people remember and trust",[["Branding","A logo, colours and look that make your business stand out and feel professional everywhere.","Logo · colours · style guide"]]],
+ ["Reach further","Grow beyond your doorstep",[["Reaching UK customers","Adverts and content aimed at people in the UK with ties to your country.","UK audiences"],["Monthly report","A plain-English summary each month of what brought in customers and what to do next.","Included in every plan"]]]];
+$('tablist').innerHTML=stages.map((s,i)=>`<button role="tab" id="tab${i}" aria-selected="${i==0}" aria-controls="panel"><b>${s[0]}</b><span>${s[1]}</span></button>`).join('');
+const show=i=>{stages.forEach((s,j)=>$('tab'+j).setAttribute('aria-selected',j==i));$('panel').innerHTML=stages[i][2].map(x=>`<div class="svc"><h4>${x[0]}</h4><p>${x[1]}</p><span class="tags">${x[2]}</span></div>`).join('');};
+$('tablist').addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(+b.id.slice(3))});
+$('tablist').addEventListener('keydown',e=>{const cur=stages.findIndex((s,j)=>$('tab'+j).getAttribute('aria-selected')=='true');if(e.key=='ArrowDown'||e.key=='ArrowRight'){const n=(cur+1)%4;show(n);$('tab'+n).focus()}if(e.key=='ArrowUp'||e.key=='ArrowLeft'){const n=(cur+3)%4;show(n);$('tab'+n).focus()}});
+show(0);
+const mk=[["South Africa","34.8M","Facebook (61.8% of social users), TikTok (47.9%), Instagram, LinkedIn for B2B","The region's biggest market. Short videos and adverts on TikTok, Instagram and Facebook."],["Zambia","4.70M","Facebook, WhatsApp, radio","A very young audience. Simple, eye-catching content on Facebook and TikTok."],["Mozambique","4.39M","Facebook, WhatsApp, Portuguese-language content","Content and adverts in Portuguese."],["Zimbabwe","3.25M","Facebook, WhatsApp groups, LinkedIn among professionals","Fast-growing online audience (+25% in a year) and a large UK community to reach."],["Botswana","1.35M","Facebook, WhatsApp","Polished branding and storytelling, especially for tourism."]];
+$('mtable').tBodies[0].innerHTML=mk.map(m=>`<tr><td class="ctry">${m[0]}</td><td class="num">${m[1]}</td><td>${m[2]}</td><td>${m[3]}</td></tr>`).join('');
+const Y='<span class="yes">✓</span>',N='<span class="no">—</span>';
+const pk=[["Free marketing check-up",Y,Y,Y],["Social media pages we look after","2","3","4"],["Posts a month","12","20","30"],["Short videos a month (from your photos and clips)","4","8","12"],["Replying to comments and messages","Weekdays","Every day","Every day"],["Google listing and reviews",Y,Y,Y],["Paid adverts on Facebook, Instagram, TikTok and Google",N,Y,Y],["Branding refresh (logo, colours, look)",N,N,Y],["Website or landing page",N,N,Y],["Adverts aimed at UK customers",N,N,Y],["Monthly report",Y,Y,Y],["Monthly catch-up call",N,Y,Y]];
+const plans=[["Essential","For new and small businesses"],["Signature","For businesses ready to grow"],["Bespoke","For established businesses"]];let sel=1;
+const drawP=()=>{$('ptable').innerHTML=`<thead><tr><th></th>${plans.map((p,i)=>`<th class="${i==sel?'hi':''}"><button type="button" class="pbtn" data-i="${i}" aria-pressed="${i==sel}">${p[0]}<small>${p[1]}</small></button></th>`).join('')}</tr></thead><tbody>`+pk.map(r=>`<tr><td>${r[0]}</td>${[1,2,3].map(j=>`<td class="${j-1==sel?'hi':''}">${r[j]}</td>`).join('')}</tr>`).join('')+'</tbody>';$('pcta').textContent='Ask about '+plans[sel][0];};
+$('ptable').addEventListener('click',e=>{const b=e.target.closest('.pbtn');if(b){sel=+b.dataset.i;drawP();}});drawP();
+const ideas=[["Restaurant · Lusaka","Lunchtime, every weekday","A short video of the kitchen posted before lunch each day, with a small local advert so office workers nearby see it at the right moment."],["Property · Harare + UK","Homes for buyers abroad","Video walk-throughs of show homes, with adverts aimed at Zimbabweans living in Birmingham, Leicester and London."],["Salon · Gaborone","Before and after","Weekly before-and-after videos, a refreshed Google listing and a simple push for reviews from happy customers."],["Safari lodge · Botswana","The quiet season","Short films of empty waterholes at dawn, advertised to people planning trips, to fill off-peak dates."],["School · Bulawayo + UK","Open day, anywhere","A short film of the school and a teacher question-and-answer video, advertised to parents in the UK."]];
+$('track').innerHTML=ideas.map(d=>`<div class="idea"><span class="tag">${d[0]}</span><h3>${d[1]}</h3><p>${d[2]}</p></div>`).join('');
+const go=dir=>{const t=$('track'),w=t.querySelector('.idea').offsetWidth+20;t.scrollBy({left:dir*w,behavior:'smooth'})};
+$('prev').addEventListener('click',()=>go(-1));$('next').addEventListener('click',()=>go(1));
+$('track').addEventListener('keydown',e=>{if(e.key=='ArrowRight')go(1);if(e.key=='ArrowLeft')go(-1)});
+$('needs').innerHTML=["Free check-up","Social media","Content & videos","Paid adverts","Branding","Website","Getting found on Google","Reaching UK customers"].map((n,i)=>`<label class="chip"><input type="checkbox" id="need${i}" value="${n}">${n}</label>`).join('');
+$('mk2').addEventListener('change',()=>{const v=$('mk2').value,w=$('morewrap');w.hidden=!(v=='More than one country'||v=='Somewhere else');w.firstChild.textContent=v=='Somewhere else'?'Which country?':'Which countries?';if(!w.hidden)$('more').focus()});
+$('f').addEventListener('submit',e=>{e.preventDefault();const nm=$('nm').value.trim(),em=$('em').value.trim();$('sent').style.display='block';
+ if(!nm||!em){$('sent').textContent='Please add your name and an email or phone number so we can reply.';$(nm?'em':'nm').focus();return}
+ $('sent').textContent='Thanks, '+nm+'. This preview form is not connected to an inbox yet, so nothing has been sent. Once the site is live, enquiries will go straight to the team.';});
+}
+</script>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+<style>@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:12px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:8em;margin-inline-start:-8.5em;color:var(--muted);font:600 13px "Instrument Sans"}td.num{text-align:start}}</style>
+</body>
+</html>
