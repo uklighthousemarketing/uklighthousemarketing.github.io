@@ -292,7 +292,7 @@ footer .big span{color:var(--blue)!important}
     <div class="dtop"><div><b>Your free marketing check-up</b><span>An example of what you'll receive</span></div></div>
     <div class="dbody">
       <div class="drows" id="drows"></div>
-      <div class="dside"><h4>What happens next</h4><ol><li>We talk you through your check-up on a call</li><li>We agree what matters most for your business</li><li>You decide if you'd like our help — no pressure</li></ol></div>
+      <div class="dside"><h4>What happens next</h4><ol><li>We call you on WhatsApp for your free consultation</li><li>We agree what matters most for your business</li><li>You decide if you'd like our help — no pressure</li></ol></div>
     </div>
   </div>
 </section>
@@ -306,8 +306,8 @@ footer .big span{color:var(--blue)!important}
 <section class="band" id="gaps" style="background:var(--soft)"><div class="wrap split">
   <div class="side">
     <h2>Your customers are out there. Are they finding you?</h2>
-    <p class="lede">Whether your customers are down the road, in another city or overseas, these are the places businesses most often lose them. Our free audit shows which ones apply to you.</p>
-    <a class="btn hot" href="#contact" style="margin-top:24px">Get my free audit</a>
+    <p class="lede">Whether your customers are down the road, in another city or overseas, these are the places businesses most often lose them. Our free consultation shows which ones apply to you.</p>
+    <a class="btn hot" href="#contact" style="margin-top:24px">Book my free consultation</a>
   </div>
   <div class="ledger" id="ledger"></div>
 </div></section>
@@ -323,7 +323,7 @@ footer .big span{color:var(--blue)!important}
       <h3 id="rt">Foundations first</h3>
       <p id="rp"></p>
       <ul id="fix"></ul>
-      <a class="btn hot" href="#contact">Get my free audit</a>
+      <a class="btn hot" href="#contact">Book my free consultation</a>
     </div>
   </div>
 </div></section>
@@ -400,19 +400,20 @@ footer .big span{color:var(--blue)!important}
   <div>
     <h2>Let's see what your marketing could be doing.</h2>
     <div class="next">
-      <div><span>1</span><p><b>Tell us about your business.</b> Two minutes, no obligation.</p></div>
-      <div><span>2</span><p><b>Get a free first-look audit</b> within one working day.</p></div>
-      <div><span>3</span><p><b>Decide what happens next.</b> The audit is yours to keep either way.</p></div>
+      <div><span>1</span><p><b>Leave your details.</b> Two minutes, no obligation.</p></div>
+      <div><span>2</span><p><b>Get a free consultation</b> by WhatsApp call.</p></div>
+      <div><span>3</span><p><b>Decide what happens next.</b> No pressure either way.</p></div>
     </div>
   </div>
   <form id="f" novalidate>
     <div class="row2"><label class="f">Your name<input id="nm" required autocomplete="name"></label><label class="f">Business<input id="biz" autocomplete="organization"></label></div>
-    <div class="row2"><label class="f">Email or phone number<input id="em" required></label>
-      <label class="f">Main market<select id="mk2"><option>South Africa</option><option>Zimbabwe</option><option>Botswana</option><option>Zambia</option><option>Mozambique</option><option>Namibia</option><option>United Kingdom</option><option>More than one country</option><option>Somewhere else</option></select></label></div>
+    <div class="row2"><label class="f">WhatsApp number<input id="wa" required inputmode="tel" autocomplete="tel" placeholder="Include country code, e.g. +263…"></label><label class="f">Email (optional)<input id="em" type="email" autocomplete="email"></label></div>
+    <label class="f">Main market<select id="mk2"><option>South Africa</option><option>Zimbabwe</option><option>Botswana</option><option>Zambia</option><option>Mozambique</option><option>Namibia</option><option>United Kingdom</option><option>More than one country</option><option>Somewhere else</option></select></label>
     <label class="f" id="morewrap" hidden>Which countries?<input id="more" placeholder="e.g. South Africa, Zambia and the UK"></label>
     <fieldset><legend>What do you need?</legend><div id="needs"></div></fieldset>
     <label class="f">Anything else?<textarea id="msg" placeholder="Goals, budget, timelines…"></textarea></label>
-    <button class="btn hot" type="submit">Send enquiry</button>
+    <input type="text" id="bot" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+    <button class="btn hot" type="submit">Request my free consultation</button>
     <div class="sent" id="sent" role="status"></div>
     <p class="mail">Prefer email? Write to us at <a href="mailto:team@uklighthousemarketing.com" style="color:var(--blue);font-weight:600">team@uklighthousemarketing.com</a></p>
   </form>
@@ -465,7 +466,7 @@ show(0);
 const mk=[["South Africa","34.8M","Facebook (61.8% of social users), TikTok (47.9%), Instagram, LinkedIn for B2B","The region's biggest market. Short videos and adverts on TikTok, Instagram and Facebook."],["Zambia","4.70M","Facebook, WhatsApp, radio","A very young audience. Simple, eye-catching content on Facebook and TikTok."],["Mozambique","4.39M","Facebook, WhatsApp, Portuguese-language content","Content and adverts in Portuguese."],["Zimbabwe","3.25M","Facebook, WhatsApp groups, LinkedIn among professionals","Fast-growing online audience (+25% in a year) and a large UK community to reach."],["Botswana","1.35M","Facebook, WhatsApp","Polished branding and storytelling, especially for tourism."]];
 $('mtable').tBodies[0].innerHTML=mk.map(m=>`<tr><td class="ctry">${m[0]}</td><td class="num">${m[1]}</td><td>${m[2]}</td><td>${m[3]}</td></tr>`).join('');
 const Y='<span class="yes">✓</span>',N='<span class="no">—</span>';
-const pk=[["Free marketing check-up",Y,Y,Y],["Social media pages we look after","2","3","4"],["Posts a month","12","20","30"],["Short videos a month (from your photos and clips)","4","8","12"],["Replying to comments and messages","Weekdays","Every day","Every day"],["Google listing and reviews",Y,Y,Y],["Paid adverts on Facebook, Instagram, TikTok and Google",N,Y,Y],["Branding refresh (logo, colours, look)",N,N,Y],["Website or landing page",N,N,Y],["Adverts aimed at UK customers",N,N,Y],["Monthly report",Y,Y,Y],["Monthly catch-up call",N,Y,Y]];
+const pk=[["Free consultation",Y,Y,Y],["Social media pages we look after","2","3","4"],["Posts a month","12","20","30"],["Short videos a month (from your photos and clips)","4","8","12"],["Replying to comments and messages","Weekdays","Every day","Every day"],["Google listing and reviews",Y,Y,Y],["Paid adverts on Facebook, Instagram, TikTok and Google",N,Y,Y],["Branding refresh (logo, colours, look)",N,N,Y],["Website or landing page",N,N,Y],["Adverts aimed at UK customers",N,N,Y],["Monthly report",Y,Y,Y],["Monthly catch-up call",N,Y,Y]];
 const plans=[["Essential","For new and small businesses"],["Signature","For businesses ready to grow"],["Bespoke","For established businesses"]];let sel=1;
 const drawP=()=>{$('ptable').innerHTML=`<thead><tr><th></th>${plans.map((p,i)=>`<th class="${i==sel?'hi':''}"><button type="button" class="pbtn" data-i="${i}" aria-pressed="${i==sel}">${p[0]}<small>${p[1]}</small></button></th>`).join('')}</tr></thead><tbody>`+pk.map(r=>`<tr><td>${r[0]}</td>${[1,2,3].map(j=>`<td class="${j-1==sel?'hi':''}">${r[j]}</td>`).join('')}</tr>`).join('')+'</tbody>';$('pcta').textContent='Ask about '+plans[sel][0];};
 $('ptable').addEventListener('click',e=>{const b=e.target.closest('.pbtn');if(b){sel=+b.dataset.i;drawP();}});drawP();
@@ -474,11 +475,19 @@ $('track').innerHTML=ideas.map(d=>`<div class="idea"><span class="tag">${d[0]}</
 const go=dir=>{const t=$('track'),w=t.querySelector('.idea').offsetWidth+20;t.scrollBy({left:dir*w,behavior:'smooth'})};
 $('prev').addEventListener('click',()=>go(-1));$('next').addEventListener('click',()=>go(1));
 $('track').addEventListener('keydown',e=>{if(e.key=='ArrowRight')go(1);if(e.key=='ArrowLeft')go(-1)});
-$('needs').innerHTML=["Free check-up","Social media","Content & videos","Paid adverts","Branding","Website","Getting found on Google","Reaching UK customers"].map((n,i)=>`<label class="chip"><input type="checkbox" id="need${i}" value="${n}">${n}</label>`).join('');
+$('needs').innerHTML=["Social media","Content & videos","Paid adverts","Branding","Website","Getting found on Google","Reaching UK customers"].map((n,i)=>`<label class="chip"><input type="checkbox" id="need${i}" value="${n}">${n}</label>`).join('');
 $('mk2').addEventListener('change',()=>{const v=$('mk2').value,w=$('morewrap');w.hidden=!(v=='More than one country'||v=='Somewhere else');w.firstChild.textContent=v=='Somewhere else'?'Which country?':'Which countries?';if(!w.hidden)$('more').focus()});
-$('f').addEventListener('submit',e=>{e.preventDefault();const nm=$('nm').value.trim(),em=$('em').value.trim();$('sent').style.display='block';
- if(!nm||!em){$('sent').textContent='Please add your name and an email or phone number so we can reply.';$(nm?'em':'nm').focus();return}
- $('sent').textContent='Thanks, '+nm+'. This preview form is not connected to an inbox yet, so nothing has been sent. Once the site is live, enquiries will go straight to the team.';});
+$('f').addEventListener('submit',async e=>{e.preventDefault();const nm=$('nm').value.trim(),wa=$('wa').value.trim(),S=$('sent');S.style.display='block';
+ if(!nm||wa.replace(/\D/g,'').length<7){S.textContent='Please add your name and your WhatsApp number (with country code) so we can call you.';$(nm?'wa':'nm').focus();return}
+ if($('bot').value)return;
+ const KEY='ff9d6cfa-273b-469e-b158-9701ad8ab10c';
+ if(KEY.startsWith('REPLACE')){S.textContent='Thanks, '+nm+'. This form is not connected yet, so nothing has been sent. Please email team@uklighthousemarketing.com for now.';return}
+ const needs=[...document.querySelectorAll('#needs input:checked')].map(x=>x.value).join(', ');
+ const btn=$('f').querySelector('button[type=submit]');btn.disabled=true;S.textContent='Sending…';
+ try{const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:KEY,subject:'New consultation request — UK Lighthouse Marketing',from_name:'UK Lighthouse Marketing website',name:nm,business:$('biz').value.trim(),whatsapp:wa,email:$('em').value.trim(),replyto:$('em').value.trim()||undefined,main_market:$('mk2').value,countries:$('more').value.trim(),needs:needs,message:$('msg').value.trim()})});
+  const j=await r.json();if(j.success){S.textContent='Thanks, '+nm+'. We will call you on WhatsApp for your free consultation.';$('f').reset();$('morewrap').hidden=true}else throw 0}
+ catch(_){S.textContent='Sorry, that did not send. Please email us at team@uklighthousemarketing.com and we will call you back.'}
+ btn.disabled=false;});
 }
 </script>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
